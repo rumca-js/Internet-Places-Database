@@ -13,8 +13,8 @@ You can easily browse the file using any SQLite program, like DBeaver!
 # Acceptable link types
 
  - domains
- - repository links. For example [https://github.com/rumca-js/Internet-Places-Database](https://github.com/rumca-js/Internet-Places-Database)
- - user spaces. Might be youtube channel link: [Linus Tech Tips YouTube Channel](https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw). Might be X/Twitter user account
+ - Repositories: GitHub, etc. Example: [https://github.com/rumca-js/Internet-Places-Database](https://github.com/rumca-js/Internet-Places-Database)
+ - Channels: YouTube,  Reddit, etc. Example: [Linus Tech Tips YouTube Channel](https://www.youtube.com/channel/UCXuqSBlHAE6Xw-yeJA0Tunw)
 
 # Not acceptable link types
 
